@@ -61,7 +61,7 @@ Yêu cầu: **Python 3.9+** (khuyên dùng Windows)
 1. Mở Command Prompt trong thư mục dự án.  
 2. Chạy:
    ```bash
-   setup_env.bat
+   setup_venv.bat
    ```
    Script này sẽ:
    - Tạo môi trường ảo `.venv`
